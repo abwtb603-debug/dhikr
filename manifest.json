@@ -1,0 +1,13 @@
+{
+  "name": "ذكِر · رفيق الذكر ورمضان",
+  "short_name": "ذكِر",
+  "description": "مواقيت الصلاة، الأذكار، المسبحة، وقسم رمضان.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07061a",
+  "theme_color": "#07061a",
+  "orientation": "portrait",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": []
+}
